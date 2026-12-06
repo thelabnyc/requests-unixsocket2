@@ -680,7 +680,7 @@ dev = [
     { name = "tox", marker = "python_full_version >= '3.11'", specifier = ">=4.65.1" },
     { name = "tox-uv", marker = "python_full_version >= '3.11'", specifier = ">=1.37.0" },
     { name = "types-requests", specifier = ">=2.33.0.20261030,<3" },
-    { name = "types-waitress", specifier = ">=3.0.1.20261122,<4" },
+    { name = "types-waitress", specifier = ">=3.0.1.20261202,<4" },
     { name = "waitress", specifier = ">=3.0.2,<4" },
 ]
 
@@ -779,11 +779,11 @@ wheels = [
 
 [[package]]
 name = "types-waitress"
-version = "3.0.1.20261122"
+version = "3.0.1.20261202"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/f0/34/7dffaedf8b2642bc15dfa331010d421a03163a9e3aee87693d2381b05383/types_waitress-3.0.1.20261122.tar.gz", hash = "sha256:fc5a9765ae171db0e37b9b20d3ba0459a4ede879652ad898b4a7ecd0db5a4f73", size = 14673, upload-time = "2026-11-22T08:58:02.8Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/30/bd/89b05cb0e6eb97ca40f7a03acdf973fdfdc8e27b797aa7ff8ea53cc22765/types_waitress-3.0.1.20261202.tar.gz", hash = "sha256:fe0166045f002eeb2af6951af5b17b7b9f88897891090ec031a53d0baa6921a3", size = 14694, upload-time = "2026-12-02T23:28:41.361Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f6/64/458d5ceff2fa0d770f44298e7c64ec9c62cbe25beadc6e29d49e04cbe68f/types_waitress-3.0.1.20261122-py3-none-any.whl", hash = "sha256:063dd77cc06add8d0a70e66b1eaa20967aed0266254963e9c3bef36ac3fdb706", size = 17560, upload-time = "2026-11-22T08:58:01.959Z" },
+    { url = "https://files.pythonhosted.org/packages/07/f4/3a0cf7767d40ffe0d1833ea58b639294ef218536e797d0f2b7fab57d5677/types_waitress-3.0.1.20261202-py3-none-any.whl", hash = "sha256:c17f5af6a519bb040c669f7ad13d2f8d42551a32013f43d363b6fcc8a8b52845", size = 17553, upload-time = "2026-12-02T23:28:40.552Z" },
 ]
 
 [[package]]
